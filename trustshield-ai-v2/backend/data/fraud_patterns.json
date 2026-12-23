@@ -1,0 +1,42 @@
+[
+  {
+    "id": "kyc_phishing_001",
+    "scam_type": "KYC Phishing Scam",
+    "description": "Scammer impersonates a bank or wallet and claims the account/KYC will expire or be blocked unless the user pays or verifies immediately.",
+    "keywords": ["kyc", "blocked", "expire", "reactivate", "verify", "bank", "account", "pay"],
+    "red_flags": ["Urgency", "Account block threat", "Small payment request", "Impersonation of bank"],
+    "recommended_action": "Do not pay. Verify only through the official bank app, website, or customer-care number."
+  },
+  {
+    "id": "loan_fee_002",
+    "scam_type": "Loan Processing Fee Scam",
+    "description": "Scammer promises loan approval but asks for an advance fee, GST, insurance, processing fee, or verification payment.",
+    "keywords": ["approved loan", "processing fee", "gst", "insurance", "advance", "disbursal"],
+    "red_flags": ["Upfront fee", "Guaranteed approval", "Pressure to pay first"],
+    "recommended_action": "Do not pay upfront fees to unknown lenders. Check lender registration and official channels."
+  },
+  {
+    "id": "investment_003",
+    "scam_type": "Fake Investment / Crypto Return Scam",
+    "description": "Scammer promises guaranteed profit, doubling money, or unrealistic returns through crypto, trading, or private investment schemes.",
+    "keywords": ["guaranteed", "double", "profit", "crypto", "trading", "investment", "return"],
+    "red_flags": ["Guaranteed returns", "Too-good-to-be-true offer", "Pressure to invest"],
+    "recommended_action": "Avoid transferring money. Verify the investment provider through official regulatory sources."
+  },
+  {
+    "id": "merchant_qr_004",
+    "scam_type": "QR Code Payment Scam",
+    "description": "Scammer asks user to scan a QR code to receive money, but the QR actually initiates a payment debit.",
+    "keywords": ["scan qr", "receive money", "refund", "upi pin", "collect request", "qr code"],
+    "red_flags": ["QR scan to receive money", "UPI PIN requested", "Refund bait"],
+    "recommended_action": "Never enter UPI PIN to receive money. Use official app history to verify requests."
+  },
+  {
+    "id": "reward_cashback_005",
+    "scam_type": "Reward / Cashback Phishing Scam",
+    "description": "Scammer claims the user has won cashback, reward points, refund, or lottery and asks them to click a link or pay a small charge.",
+    "keywords": ["cashback", "reward", "lottery", "claim", "refund", "click link", "processing charge"],
+    "red_flags": ["Unexpected reward", "Suspicious link", "Small charge to claim"],
+    "recommended_action": "Do not click the link or pay. Open the official app directly and verify offers there."
+  }
+]
